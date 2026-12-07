@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+/* Palette ExamTPGit : bleu vif #149BEF (principal), orange #F6951B (accent), blanc */
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@theme {
+  --color-brand-50: #eef8fe;
+  --color-brand-100: #d8effd;
+  --color-brand-200: #b4e0fb;
+  --color-brand-300: #7fcaf7;
+  --color-brand-400: #45b2f3;
+  --color-brand-500: #149bef;
+  --color-brand-600: #0a7fcc;
+  --color-brand-700: #0b65a4;
+  --color-brand-800: #0f5587;
+  --color-brand-900: #124770;
+
+  --color-accent-50: #fff7ec;
+  --color-accent-100: #feecd3;
+  --color-accent-200: #fdd5a6;
+  --color-accent-300: #fbb76d;
+  --color-accent-400: #f8a43f;
+  --color-accent-500: #f6951b;
+  --color-accent-600: #e07809;
+  --color-accent-700: #b95a0b;
+  --color-accent-800: #944711;
+  --color-accent-900: #783b12;
+
+  --color-terminal: #0d1b2a;
+}
+
+body {
+  background: #ffffff;
+  color: #0f172a;
+}
+
+.whitespace-pre-code {
+  white-space: pre-wrap;
+  word-break: break-word;
+}
